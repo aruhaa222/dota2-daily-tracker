@@ -1,18 +1,6 @@
-# Dota 2 daily report: 2026-11-29
-
-- Account ID: 294194492
-- Collected (UTC): 2026-11-29T16:09:54Z
-- Compared with snapshot: 2026-11-28T16:53:23Z
-- New matches since previous snapshot: 0
-
-## Recent matches
-
-Recent-match data was unavailable in this run; no new-match count was inferred.
-
-## Data access warnings
-
-- player: TimeoutError: The read operation timed out
-- recent_matches: TimeoutError: The read operation timed out
-- win_loss: TimeoutError: The read operation timed out
-- heroes: TimeoutError: The read operation timed out
-- ratings: TimeoutError: The read operation timed out
+# DotaPulse Coach — 30.11.2026
+Проверка: 16:34 МСК. Снимок: 30.11 04:21:12 МСК, SHA 9f34a9d29be6fb12c49d6125ce4a0994eda2c1fc. Предыдущий: 29.11 19:56:34 МСК, SHA c3243d9c663a532e5bcd3fb235693b4ff4aabfc1. Ошибок текущего снимка нет. Новых ID: 0. Последний матч Hoodwink 9109582943, 2026-11-28 22:44 МСК, поражение, 2/9/7.
+Общий WR 51,45% (1940/3771); последние 5/10/20: 20/20/25%. Смертей за 10 минут по суммарному времени последних 20: 2,84. Расчётный MMR 3893,78; rank_tier 61 (Ancient I).
+Ringmaster 241/479 (50,31%), последние 20: 3/16; Dazzle 110/206 (53,40%), нет игр; Disruptor 60/112 (53,57%), 0/1; Winter Wyvern 12/17 (70,59%), нет игр.
+Цель: <=2,5 смерти за 10 минут в трёх рейтинговых играх; новых данных для оценки нет. Упражнение: разобрать три смерти Hoodwink, проверить угрозы и путь отхода после контроля. Причины не подтверждены.
+Независимый API не запрашивался; сырые снимки не изменены. Панель https://aruhaa222.github.io/dota2-daily-tracker/ — источник от 04:21 МСК, отображение не проверено.
