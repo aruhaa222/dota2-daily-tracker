@@ -1,26 +1,34 @@
-# DotaPulse Coach — 04.12.2026
+# Dota 2 daily report: 2026-12-04
 
-Аккаунт 294194492. Проверка 04.12.2026 около 16:40 МСК.
-Источник: data/latest.json, сбор 04.12.2026 11:17:49 МСК (08:17:49 UTC), blob 0c93c0486c43de45342cd37d3021cbed97f3c8f9.
-Предыдущий: data/2026-12-03.json, 03.12.2026 13:15:19 МСК, blob c074102a4c678f0e65cb6d3e9cdd42551e44f3d3.
-Ошибки: отсутствуют. Все 20 ID совпадают; новых матчей в доступном окне нет.
-Последний матч: 28.11.2026 22:44:43 МСК, Hoodwink, 9109582943, поражение, 2/9/7.
+- Account ID: 294194492
+- Collected (UTC): 2026-12-04T15:50:03Z
+- Compared with snapshot: 2026-12-03T10:15:19Z
+- New matches since previous snapshot: 0
 
-## Статистика
-- 1940 побед / 1831 поражение, WR 51.45%.
-- WR 5/10/20: 20% / 20% / 25%.
-- Смерти за 10 минут: 2,84 (сумма смертей / суммарная длительность последних 20 игр × 10).
-- Расчётный MMR 3893,78; rank_tier 61 (Ancient I), без изменений.
+## Overall record (OpenDota)
 
-| Герой | Общий WR | В последних 20 |
-|---|---:|---:|
-| Ringmaster | 241/479 (50,31%) | 3/16 |
-| Dazzle | 110/206 (53,40%) | нет игр |
-| Disruptor | 60/112 (53,57%) | 0/1 |
-| Winter Wyvern | 12/17 (70,59%) | нет игр |
+- Wins / losses: 1940 / 1831
+- Win rate: 51.4%
 
-## Тренировка
-Приоритет: безопасный отход после контроля. Упражнение: разобрать три смерти в матче 9109582943, найти безопасную альтернативную позицию. Цель: не более 2,5 смерти за 10 минут суммарно в следующих трёх рейтинговых играх; новых данных для оценки нет. Причины смертей без реплея не установлены.
+## Recent matches
 
-Независимый API не запрашивался; сырые снимки не изменены. Источник веб-панели https://aruhaa222.github.io/dota2-daily-tracker/ актуален на 11:17 МСК; отображение сайта отдельно не проверялось.
-Для подробного разбора можно прислать ID матча.
+- Match `9109582943`: LOSS; K/D/A 2/9/7; duration 35 min
+- Match `9106749451`: LOSS; K/D/A 9/15/43; duration 51 min
+- Match `9106635654`: LOSS; K/D/A 4/15/16; duration 41 min
+- Match `9106123775`: LOSS; K/D/A 6/16/17; duration 40 min
+- Match `9106070423`: WIN; K/D/A 5/10/29; duration 42 min
+- Match `9106035961`: LOSS; K/D/A 4/16/19; duration 37 min
+- Match `9105947846`: LOSS; K/D/A 6/10/16; duration 43 min
+- Match `9105898762`: LOSS; K/D/A 6/8/9; duration 44 min
+- Match `9105314178`: LOSS; K/D/A 12/13/26; duration 43 min
+- Match `9104397894`: WIN; K/D/A 5/20/33; duration 53 min
+- Match `9104356245`: LOSS; K/D/A 4/12/26; duration 49 min
+- Match `9104204605`: WIN; K/D/A 7/3/22; duration 30 min
+- Match `9104119368`: LOSS; K/D/A 4/18/19; duration 44 min
+- Match `9103106916`: WIN; K/D/A 10/9/25; duration 48 min
+- Match `9103005779`: LOSS; K/D/A 7/15/25; duration 54 min
+- Match `9102925735`: LOSS; K/D/A 4/6/10; duration 46 min
+- Match `9102060784`: LOSS; K/D/A 3/11/13; duration 33 min
+- Match `9101904570`: WIN; K/D/A 10/15/26; duration 44 min
+- Match `9101873539`: LOSS; K/D/A 3/10/7; duration 38 min
+- Match `9101781697`: LOSS; K/D/A 5/14/11; duration 35 min
