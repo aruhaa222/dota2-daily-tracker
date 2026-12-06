@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-06T00:58:27Z",
+  "collected_at_utc": "2026-12-06T16:18:03Z",
   "account_id": 294194492,
   "player": {
     "profile": {
@@ -22,8 +22,8 @@
     },
     "rank_tier": 61,
     "leaderboard_rank": null,
-    "computed_mmr": 3893.78,
-    "computed_mmr_turbo": 4042.48,
+    "computed_mmr": 3893.7805,
+    "computed_mmr_turbo": 4042.4849,
     "aliases": [
       {
         "personaname": "<.>",
@@ -2025,6 +2025,5 @@
   ],
   "errors": {},
   "new_matches_since_previous_run": [],
-  "comparison_snapshot": "2026-12-05T17:13:36Z",
-  "comparison_note": "Only IDs absent from the previous recent_matches list are marked new; older matches beyond the API window cannot be detected."
+  "comparison_snapshot": "2026-12-05T17:13:36Z"
 }
