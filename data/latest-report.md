@@ -1,34 +1,35 @@
 # Dota 2 daily report: 2026-12-15
 
 - Account ID: 294194492
-- Collected (UTC): 2026-12-15T03:27:55Z
-- Compared with snapshot: 2026-12-13T23:47:46Z
-- New matches since previous snapshot: 0
+- GitHub snapshot: 2026-12-15T05:07:22Z (SHA: cadaf9672baa0d4a28ed6544e2918b23955c5d7a)
+- Compared with: 2026-12-13T23:47:46Z
+- New matches: 0 (all 20 match IDs are present in the previous snapshot)
+- Last real match: 2026-11-28 22:44:43 МСК — Hoodwink, LOSS, match 9109582943
 
-## Overall record (OpenDota)
-
+## Account statistics
 - Wins / losses: 1940 / 1831
-- Win rate: 51.4%
+- Overall win rate: 51.45%
+- Last 5 / 10 / 20 win rate: 20% / 20% / 25%
+- Deaths per 10 minutes, last 5 / 10 / 20: 3.07 / 3.04 / 2.84
+- computed_mmr: 3893.78 (estimated only)
+- rank_tier: 61 (Ancient I), unchanged from previous snapshot
 
-## Recent matches
+## Hero records
+- Ringmaster: 241/479 (50.31%)
+- Dazzle: 110/206 (53.40%)
+- Disruptor: 60/112 (53.57%)
+- Winter Wyvern: 12/17 (70.59%)
 
-- Match `9109582943`: LOSS; K/D/A 2/9/7; duration 35 min
-- Match `9106749451`: LOSS; K/D/A 9/15/43; duration 51 min
-- Match `9106635654`: LOSS; K/D/A 4/15/16; duration 41 min
-- Match `9106123775`: LOSS; K/D/A 6/16/17; duration 40 min
-- Match `9106070423`: WIN; K/D/A 5/10/29; duration 42 min
-- Match `9106035961`: LOSS; K/D/A 4/16/19; duration 37 min
-- Match `9105947846`: LOSS; K/D/A 6/10/16; duration 43 min
-- Match `9105898762`: LOSS; K/D/A 6/8/9; duration 44 min
-- Match `9105314178`: LOSS; K/D/A 12/13/26; duration 43 min
-- Match `9104397894`: WIN; K/D/A 5/20/33; duration 53 min
-- Match `9104356245`: LOSS; K/D/A 4/12/26; duration 49 min
-- Match `9104204605`: WIN; K/D/A 7/3/22; duration 30 min
-- Match `9104119368`: LOSS; K/D/A 4/18/19; duration 44 min
-- Match `9103106916`: WIN; K/D/A 10/9/25; duration 48 min
-- Match `9103005779`: LOSS; K/D/A 7/15/25; duration 54 min
-- Match `9102925735`: LOSS; K/D/A 4/6/10; duration 46 min
-- Match `9102060784`: LOSS; K/D/A 3/11/13; duration 33 min
-- Match `9101904570`: WIN; K/D/A 10/15/26; duration 44 min
-- Match `9101873539`: LOSS; K/D/A 3/10/7; duration 38 min
-- Match `9101781697`: LOSS; K/D/A 5/14/11; duration 35 min
+## Last match details
+- Hoodwink; K/D/A 2/9/7; GPM/XPM 203/326
+- Hero damage 10,126; healing 235; duration 35:16
+- Player was Dire (slot 130); Radiant won.
+
+## Coaching
+Priority: reduce avoidable deaths and improve positioning before committing or retreating.
+Exercise: review three deaths in match 9109582943 and identify the earliest safe retreat decision.
+Next-session target: no more than 2.5 deaths per 10 minutes across the next three ranked games.
+Previous target cannot be evaluated because there are no new matches. No reliable role/ward/stack/save/teamfight fields are asserted.
+
+## Data freshness
+Checked 2026-12-15 16:39 МСК. latest.json was collected at 08:07:22 МСК and is about 8h32m old; errors object is empty. No independent direct API request was made. Raw snapshots were not modified. The previous report file was older than latest.json and has been refreshed.
