@@ -1,28 +1,18 @@
-# DotaPulse Coach — 2026-12-16
+# Dota 2 daily report: 2026-12-16
 
-Аккаунт 294194492. Новых матчей: 0 (сравнение 20 ID с 15 декабря).
+- Account ID: 294194492
+- Collected (UTC): 2026-12-16T17:53:30Z
+- Compared with snapshot: 2026-12-15T05:07:22Z
+- New matches since previous snapshot: 0
 
-Снимок: 2026-12-16T03:44:24Z, SHA c378a93a93b9e530d9b93cfb5633a4e6acd30323; предыдущий: 2026-12-15T05:07:22Z, SHA cadaf9672baa0d4a28ed6544e2918b23955c5d7a. Проверка: 16 декабря, 16:28 МСК. errors: {}. Независимый API не запрашивался; сырые файлы не изменялись.
+## Recent matches
 
-Общий WR: 51.45% (1940/1831 побед/поражений). Ancient I (rank_tier 61, без изменений), расчётный MMR 3893,78.
+Recent-match data was unavailable in this run; no new-match count was inferred.
 
-| Игры | WR | Смерти на 10 минут |
-|---|---|---|
-| 5 | 1/5 (20%) | 3.07 |
-| 10 | 2/10 (20%) | 3.04 |
-| 20 | 5/20 (25%) | 2.84 |
+## Data access warnings
 
-Смерти на 10 минут = суммарные смерти / суммарная длительность × 600 секунд, не смерти в первые 10 минут.
-
-Последний матч: 2026-11-28 22:44:43 МСК, Hoodwink, поражение, ID 9109582943, 2/9/7, GPM/XPM 203/326, урон 10126, лечение 235, 35:16. Дата пересчитана из start_time.
-
-- Ringmaster: 241/479, 50.31%
-- Dazzle: 110/206, 53.40%
-- Disruptor: 60/112, 53.57%
-- Winter Wyvern: 12/17, 70.59%
-
-Ringmaster в последних 20: 3/16, 2.85 смертей на 10 минут. Роли, варды, стаки, сейвы и участие в драках не оценивались из-за недостатка данных.
-
-Приоритет: позиционирование после контроля. Упражнение: разобрать три смерти и найти безопасный момент отхода. Цель: не более 2,5 смертей на 10 минут суммарно за три рейтинговых матча. Предыдущая цель не оценена: новых игр нет.
-
-Веб-панель: https://aruhaa222.github.io/dota2-daily-tracker/ — источник от 16 декабря, 06:44 МСК; отображение отдельно не проверялось. Для индивидуального разбора пришли ID матча.
+- player: HTTPError: HTTP Error 429: Too Many Requests
+- recent_matches: HTTPError: HTTP Error 429: Too Many Requests
+- win_loss: HTTPError: HTTP Error 429: Too Many Requests
+- heroes: HTTPError: HTTP Error 429: Too Many Requests
+- ratings: HTTPError: HTTP Error 429: Too Many Requests
