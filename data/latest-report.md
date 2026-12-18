@@ -1,8 +1,8 @@
-# Dota 2 daily report: 2026-12-17
+# Dota 2 daily report: 2026-12-18
 
 - Account ID: 294194492
-- Collected (UTC): 2026-12-17T14:10:20Z
-- Compared with snapshot: 2026-12-16T18:56:45Z
+- Collected (UTC): 2026-12-18T13:44:47Z
+- Compared with snapshot: 2026-12-17T22:48:34Z
 - New matches since previous snapshot: 0
 
 ## Overall record (OpenDota)
