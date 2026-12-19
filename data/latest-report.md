@@ -1,34 +1,11 @@
-# Dota 2 daily report: 2026-12-19
+# DotaPulse Coach — 19 декабря 2026
 
-- Account ID: 294194492
-- Collected (UTC): 2026-12-19T13:05:05Z
-- Compared with snapshot: 2026-12-18T22:47:30Z
-- New matches since previous snapshot: 0
-
-## Overall record (OpenDota)
-
-- Wins / losses: 1940 / 1831
-- Win rate: 51.4%
-
-## Recent matches
-
-- Match `9109582943`: LOSS; K/D/A 2/9/7; duration 35 min
-- Match `9106749451`: LOSS; K/D/A 9/15/43; duration 51 min
-- Match `9106635654`: LOSS; K/D/A 4/15/16; duration 41 min
-- Match `9106123775`: LOSS; K/D/A 6/16/17; duration 40 min
-- Match `9106070423`: WIN; K/D/A 5/10/29; duration 42 min
-- Match `9106035961`: LOSS; K/D/A 4/16/19; duration 37 min
-- Match `9105947846`: LOSS; K/D/A 6/10/16; duration 43 min
-- Match `9105898762`: LOSS; K/D/A 6/8/9; duration 44 min
-- Match `9105314178`: LOSS; K/D/A 12/13/26; duration 43 min
-- Match `9104397894`: WIN; K/D/A 5/20/33; duration 53 min
-- Match `9104356245`: LOSS; K/D/A 4/12/26; duration 49 min
-- Match `9104204605`: WIN; K/D/A 7/3/22; duration 30 min
-- Match `9104119368`: LOSS; K/D/A 4/18/19; duration 44 min
-- Match `9103106916`: WIN; K/D/A 10/9/25; duration 48 min
-- Match `9103005779`: LOSS; K/D/A 7/15/25; duration 54 min
-- Match `9102925735`: LOSS; K/D/A 4/6/10; duration 46 min
-- Match `9102060784`: LOSS; K/D/A 3/11/13; duration 33 min
-- Match `9101904570`: WIN; K/D/A 10/15/26; duration 44 min
-- Match `9101873539`: LOSS; K/D/A 3/10/7; duration 38 min
-- Match `9101781697`: LOSS; K/D/A 5/14/11; duration 35 min
+Проверка: 19 декабря, 16:43 МСК. Новых матчей нет: все 20 ID снимка 19 декабря присутствуют в снимке 18 декабря.
+Источник анализа: data/2026-12-19.json, 2026-12-19T13:05:05Z (16:05 МСК), SHA ec22ae1b45ad3bf02af219b6ca8bb10d03dbc5b4, errors: {}.
+latest.json и предыдущий снимок data/2026-12-18.json: 2026-12-18T22:47:30Z (19 декабря 01:47 МСК), SHA 6b17c08c7c33a8679091e78cd6bb08ed636c61e8, errors: {}. latest.json отстаёт на 14 ч 17 мин от датированного снимка. Предыдущий latest-report.md уже отражал свежий снимок.
+Общий WR: 51,45% (1940/3771). WR 5/10/20: 20/20/25%. Смертей на 10 минут полной длительности: 3,07/3,04/2,84. Расчётный MMR 3893,78; rank_tier 61 (Ancient I), без изменения.
+Герои: Ringmaster 241/479 (50,31%), Dazzle 110/206 (53,40%), Disruptor 60/112 (53,57%), Winter Wyvern 12/17 (70,59%). Ringmaster в последних 20: 3/16 (18,75%), 2,85 смерти на 10 мин.
+Последний матч: 28 ноября 22:44:43 МСК, Hoodwink, поражение, ID 9109582943, 2/9/7, GPM/XPM 203/326, урон 10126, лечение 235, 35:16.
+Приоритет: позиционирование после контроля. Упражнение: разобрать три смерти и найти безопасный момент отхода. Цель: <=2,5 смерти на 10 минут суммарно за следующие три рейтинговые игры. Предыдущую цель оценить нельзя. Варды, стаки, сейвы, роли и драки не оцениваются без достаточных данных.
+Публичный поиск не дал актуальной статистики аккаунта; прямой API не запрашивался. Сырые снимки не изменялись.
+Панель: https://aruhaa222.github.io/dota2-daily-tracker/ — latest.json от 01:47 МСК, отображение не проверялось. Для персонального разбора можно прислать ID матча.
