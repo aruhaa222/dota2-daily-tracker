@@ -1,34 +1,16 @@
-# Dota 2 daily report: 2026-12-25
+# DotaPulse Coach — 26.12.2026
 
-- Account ID: 294194492
-- Collected (UTC): 2026-12-25T14:39:52Z
-- Compared with snapshot: 2026-12-24T23:27:38Z
-- New matches since previous snapshot: 0
+Проверка 16:52 МСК. Снимок 2026-12-25T23:26:09Z (26.12 02:26 МСК), SHA d1e3dcafae508397910ad1345cd3f1790fe43aa1, errors: {}. Датированный файл 25.12 идентичен latest.json; сравнение с 24.12 (2026-12-24T23:27:38Z): новых ID 0, также 0 относительно 25.12. Файл 26.12 отсутствовал при проверке. Последний матч 2026-12-19 23:25:08 МСК, Timbersaw Turbo, поражение 0/14/0, ID 9155562874. Последний ranked 2026-11-28 22:44:43 МСК.
 
-## Overall record (OpenDota)
+Расчётный MMR 3893.78, rank_tier 61 (Ancient I), без изменения относительно 24.12. Общий WR 51.45% (1940/1831 побед/поражений).
 
-- Wins / losses: 1940 / 1831
-- Win rate: 51.4%
+- Последние 5: WR 20.00%, смертей на 10 минут 2.76
+- Последние 10: WR 20.00%, смертей на 10 минут 2.81
+- Последние 20: WR 30.00%, смертей на 10 минут 2.76
 
-## Recent matches
+- Ringmaster: 241/479, 50.31%
+- Dazzle: 110/206, 53.40%
+- Disruptor: 60/112, 53.57%
+- Winter Wyvern: 12/17, 70.59%
 
-- Match `9155562874`: LOSS; K/D/A 0/14/0; duration 39 min
-- Match `9155465916`: WIN; K/D/A 0/3/0; duration 36 min
-- Match `9109582943`: LOSS; K/D/A 2/9/7; duration 35 min
-- Match `9106749451`: LOSS; K/D/A 9/15/43; duration 51 min
-- Match `9106635654`: LOSS; K/D/A 4/15/16; duration 41 min
-- Match `9106123775`: LOSS; K/D/A 6/16/17; duration 40 min
-- Match `9106070423`: WIN; K/D/A 5/10/29; duration 42 min
-- Match `9106035961`: LOSS; K/D/A 4/16/19; duration 37 min
-- Match `9105947846`: LOSS; K/D/A 6/10/16; duration 43 min
-- Match `9105898762`: LOSS; K/D/A 6/8/9; duration 44 min
-- Match `9105314178`: LOSS; K/D/A 12/13/26; duration 43 min
-- Match `9104397894`: WIN; K/D/A 5/20/33; duration 53 min
-- Match `9104356245`: LOSS; K/D/A 4/12/26; duration 49 min
-- Match `9104204605`: WIN; K/D/A 7/3/22; duration 30 min
-- Match `9104119368`: LOSS; K/D/A 4/18/19; duration 44 min
-- Match `9103106916`: WIN; K/D/A 10/9/25; duration 48 min
-- Match `9103005779`: LOSS; K/D/A 7/15/25; duration 54 min
-- Match `9102925735`: LOSS; K/D/A 4/6/10; duration 46 min
-- Match `9102060784`: LOSS; K/D/A 3/11/13; duration 33 min
-- Match `9101904570`: WIN; K/D/A 10/15/26; duration 44 min
+Ringmaster в последних 20: 3/14, WR 21.43%, смертей на 10 минут 2.80. Смертность нормализована по полной длительности. Варды, стаки, сейвы, роли и драки достоверно не оценены. Приоритет: позиционирование после контроля; разобрать три смерти в ranked-реплее; цель ≤2,5 смертей на 10 минут за следующие три ranked-игры. Предыдущая цель не оценена. Публичный поиск не подтвердил данные независимо, прямой API не запрашивался; сырые снимки не изменены. Веб-панель https://aruhaa222.github.io/dota2-daily-tracker/ — свежесть источника 02:26 МСК, отображение не проверено. Для разбора пришли ID матча.
