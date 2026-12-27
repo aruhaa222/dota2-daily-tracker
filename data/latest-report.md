@@ -1,34 +1,17 @@
-# Dota 2 daily report: 2026-12-26
+# DotaPulse Coach | 27 декабря 2026
 
-- Account ID: 294194492
-- Collected (UTC): 2026-12-26T14:04:20Z
-- Compared with snapshot: 2026-12-25T23:26:09Z
-- New matches since previous snapshot: 0
+Новых матчей нет: 20 ID совпадают со снимками за 26 и 25 декабря.
+Снимок: 2026-12-26T22:47:21Z (27 декабря 01:47 МСК); SHA 6d55507acb4ce95cf106f12098a870024362563c; errors: {}. Проверка: около 16:22 МСК. Предыдущий независимый снимок: 2026-12-25T23:26:09Z.
+Расчётный MMR 3893,78; rank_tier 61 (Ancient I), без изменений.
+Общий WR 51,45% (1940/3771).
+| Матчи | WR | Смертей на 10 мин |
+|---|---:|---:|
+|5|20%|2,76|
+|10|20%|2,81|
+|20|30%|2,76|
 
-## Overall record (OpenDota)
-
-- Wins / losses: 1940 / 1831
-- Win rate: 51.4%
-
-## Recent matches
-
-- Match `9155562874`: LOSS; K/D/A 0/14/0; duration 39 min
-- Match `9155465916`: WIN; K/D/A 0/3/0; duration 36 min
-- Match `9109582943`: LOSS; K/D/A 2/9/7; duration 35 min
-- Match `9106749451`: LOSS; K/D/A 9/15/43; duration 51 min
-- Match `9106635654`: LOSS; K/D/A 4/15/16; duration 41 min
-- Match `9106123775`: LOSS; K/D/A 6/16/17; duration 40 min
-- Match `9106070423`: WIN; K/D/A 5/10/29; duration 42 min
-- Match `9106035961`: LOSS; K/D/A 4/16/19; duration 37 min
-- Match `9105947846`: LOSS; K/D/A 6/10/16; duration 43 min
-- Match `9105898762`: LOSS; K/D/A 6/8/9; duration 44 min
-- Match `9105314178`: LOSS; K/D/A 12/13/26; duration 43 min
-- Match `9104397894`: WIN; K/D/A 5/20/33; duration 53 min
-- Match `9104356245`: LOSS; K/D/A 4/12/26; duration 49 min
-- Match `9104204605`: WIN; K/D/A 7/3/22; duration 30 min
-- Match `9104119368`: LOSS; K/D/A 4/18/19; duration 44 min
-- Match `9103106916`: WIN; K/D/A 10/9/25; duration 48 min
-- Match `9103005779`: LOSS; K/D/A 7/15/25; duration 54 min
-- Match `9102925735`: LOSS; K/D/A 4/6/10; duration 46 min
-- Match `9102060784`: LOSS; K/D/A 3/11/13; duration 33 min
-- Match `9101904570`: WIN; K/D/A 10/15/26; duration 44 min
+Смертность по суммарной длительности. Ringmaster 241/479 (50,31%), последние 20: 3/14, 21,43%, 2,80 смертей/10 мин. Dazzle 110/206 (53,40%), Disruptor 60/112 (53,57%), Winter Wyvern 12/17 (70,59%).
+Последний матч: 19 декабря 23:25 МСК, Timbersaw Turbo, поражение 0/14/0, ID 9155562874. Последний ranked: 28 ноября 22:44 МСК.
+Приоритет: позиционирование после контроля. Упражнение: разобрать три смерти. Цель: <=2,5 смертей/10 мин за следующие три ranked. Предыдущая цель не оценена.
+Роли, варды, стаки, сейвы и участие в драках не оценены: недостаточно данных. Публичный поиск не подтвердил данные аккаунта независимо; прямой API не запрашивался. Сырые снимки не изменены.
+[Панель 5.0](https://aruhaa222.github.io/dota2-daily-tracker/), источник от 01:47 МСК, отображение не проверено. Для разбора нужен ID матча.
